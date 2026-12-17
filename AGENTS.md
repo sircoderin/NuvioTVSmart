@@ -7,3 +7,5 @@ For webOS performance work, TV profiling, or maintaining the performance fork, r
 Keep runtime configuration in ignored `local.properties` or `.cache/`; commit source, tests, and documentation. Raw CPU profiles, screenshots, installed bundles, device keys, and packaged builds stay local.
 
 Validate changes with the relevant unit tests and repository lint/build commands. TV performance claims require measurements on the actual device, with temporary probes and visual overrides cleaned up afterward.
+
+Code comments follow the existing style: present tense, the current behaviour and why. No references to docs, device measurements or history, and no "rather than / no longer / instead / still" wording. Measurements and performance reasoning go in docs/performance/RESULTS.md and CONTINUE.md.
